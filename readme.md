@@ -1,0 +1,3 @@
+# HR XML Export Tool
+
+This is a PHP-based demo web application, for a course of Advanced Database Technologies at University of Ruse, that exports HR database tables to XML format with built-in data validation and integrity checking. The tool provides a user-friendly interface for selecting which database table to export and how many rows to include, and then generates properly structured XML files validated against DTD (Document Type Definition) schemas.

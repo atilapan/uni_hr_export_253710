@@ -1,0 +1,18 @@
+<!ELEMENT hrExport (rows, control)>
+<!ATTLIST hrExport table CDATA #REQUIRED exportedAt CDATA #REQUIRED>
+
+<!ELEMENT rows (row+)>
+
+<!ELEMENT row (EMPLOYEE_ID, START_DATE, END_DATE, JOB_ID, DEPARTMENT_ID)>
+<!ELEMENT EMPLOYEE_ID (#PCDATA)>
+<!ELEMENT START_DATE (#PCDATA)>
+<!ELEMENT END_DATE (#PCDATA)>
+<!ELEMENT JOB_ID (#PCDATA)>
+<!ELEMENT DEPARTMENT_ID (#PCDATA)>
+
+<!ELEMENT control (rowCount, columnCount, minId, maxId, checksum)>
+<!ELEMENT rowCount (#PCDATA)>
+<!ELEMENT columnCount (#PCDATA)>
+<!ELEMENT minId (#PCDATA)>
+<!ELEMENT maxId (#PCDATA)>
+<!ELEMENT checksum (#PCDATA)>

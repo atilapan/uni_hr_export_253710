@@ -1,0 +1,15 @@
+<!ELEMENT hrExport (rows, control)>
+<!ATTLIST hrExport table CDATA #REQUIRED exportedAt CDATA #REQUIRED>
+
+<!ELEMENT rows (row+)>
+
+<!ELEMENT row (REGION_ID, REGION_NAME)>
+<!ELEMENT REGION_ID (#PCDATA)>
+<!ELEMENT REGION_NAME (#PCDATA)>
+
+<!ELEMENT control (rowCount, columnCount, minId, maxId, checksum)>
+<!ELEMENT rowCount (#PCDATA)>
+<!ELEMENT columnCount (#PCDATA)>
+<!ELEMENT minId (#PCDATA)>
+<!ELEMENT maxId (#PCDATA)>
+<!ELEMENT checksum (#PCDATA)>

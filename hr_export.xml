@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hrExport SYSTEM "hr_export_regions.dtd">
+<hrExport table="regions" exportedAt="2026-02-06T12:59:37+01:00">
+  <rows>
+    <row>
+      <REGION_ID>1</REGION_ID>
+      <REGION_NAME>Europe&#13;</REGION_NAME>
+    </row>
+    <row>
+      <REGION_ID>2</REGION_ID>
+      <REGION_NAME>Americas&#13;</REGION_NAME>
+    </row>
+    <row>
+      <REGION_ID>3</REGION_ID>
+      <REGION_NAME>Asia&#13;</REGION_NAME>
+    </row>
+    <row>
+      <REGION_ID>4</REGION_ID>
+      <REGION_NAME>Middle East and Africa&#13;</REGION_NAME>
+    </row>
+  </rows>
+  <control>
+    <rowCount>4</rowCount>
+    <columnCount>2</columnCount>
+    <minId>1</minId>
+    <maxId>4</maxId>
+    <checksum>54</checksum>
+  </control>
+</hrExport>

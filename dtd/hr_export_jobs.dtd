@@ -1,0 +1,17 @@
+<!ELEMENT hrExport (rows, control)>
+<!ATTLIST hrExport table CDATA #REQUIRED exportedAt CDATA #REQUIRED>
+
+<!ELEMENT rows (row+)>
+
+<!ELEMENT row (JOB_ID, JOB_TITLE, MIN_SALARY, MAX_SALARY)>
+<!ELEMENT JOB_ID (#PCDATA)>
+<!ELEMENT JOB_TITLE (#PCDATA)>
+<!ELEMENT MIN_SALARY (#PCDATA)>
+<!ELEMENT MAX_SALARY (#PCDATA)>
+
+<!ELEMENT control (rowCount, columnCount, minId, maxId, checksum)>
+<!ELEMENT rowCount (#PCDATA)>
+<!ELEMENT columnCount (#PCDATA)>
+<!ELEMENT minId (#PCDATA)>
+<!ELEMENT maxId (#PCDATA)>
+<!ELEMENT checksum (#PCDATA)>
